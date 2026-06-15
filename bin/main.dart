@@ -1,8 +1,8 @@
 import 'package:oop3/triangle.dart';
 
 void main() {
-  final firstTriangle = Triangle.m(10, 20);
+  final firstTriangle = Triangle.m(10, 10);
 
-  print('Height:${firstTriangle.height} mm');
-  print('Height: ${firstTriangle.widht} mm');
+  print('Height:${firstTriangle.heightInFeet} feet');
+  print('${firstTriangle} cm');
 }
